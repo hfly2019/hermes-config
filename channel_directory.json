@@ -1,0 +1,44 @@
+{
+  "updated_at": "2026-06-10T20:04:10.196843",
+  "platforms": {
+    "telegram": [],
+    "discord": [],
+    "whatsapp": [
+      {
+        "id": "252664990429318@lid",
+        "name": "Nova",
+        "type": "dm",
+        "thread_id": null
+      }
+    ],
+    "slack": [],
+    "signal": [],
+    "mattermost": [],
+    "matrix": [],
+    "homeassistant": [],
+    "email": [],
+    "sms": [],
+    "dingtalk": [],
+    "msgraph_webhook": [],
+    "feishu": [
+      {
+        "id": "oc_c6e7d54246f6c976ce923f6c378c7f11",
+        "name": "oc_c6e7d54246f6c976ce923f6c378c7f11",
+        "type": "dm",
+        "thread_id": null
+      }
+    ],
+    "wecom": [],
+    "wecom_callback": [],
+    "weixin": [],
+    "bluebubbles": [],
+    "qqbot": [],
+    "yuanbao": [],
+    "google_chat": [],
+    "irc": [],
+    "line": [],
+    "ntfy": [],
+    "simplex": [],
+    "teams": []
+  }
+}

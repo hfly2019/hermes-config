@@ -1,0 +1,52 @@
+# ===== Runtime / State (Never Back Up) =====
+*.lock
+*.pid
+*.db-shm
+*.db-wal
+gateway.lock
+auth.lock
+lcm.db
+state.db
+kanban.db
+response_store.db
+
+# ===== Caches & Temp =====
+cache/
+bootstrap-cache/
+audio_cache/
+image_cache/
+logs/
+node/
+sandboxes/
+pastes/
+lsp/
+backups/
+state-snapshots/
+interrupt_debug.log
+
+# ===== Session & Memory Runtime =====
+sessions/
+memories/
+migration/
+pairing/
+images/
+whatsapp/
+feishu_seen_message_ids.json
+processes.json
+
+# ===== Hermes Submodules (already backed up elsewhere) =====
+workspace/
+hermes-agent/
+
+# ===== Embedded Git Repos (standalone) =====
+skills/openclaw-imports/
+
+# ===== Credentials (Excluded - use .env.template) =====
+.env
+config.yaml
+auth.json
+config.*.bak
+
+# ===== OS Artifacts =====
+.DS_Store
+*.log
